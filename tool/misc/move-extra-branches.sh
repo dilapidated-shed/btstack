@@ -4,7 +4,7 @@ set -euo pipefail
 # --- CONFIG ---
 OLD_REMOTE="origin"
 NEW_REMOTE="btstack-extra"
-PROTECTED_BRANCHES=("main" "master" "develop" "v0.9")
+PROTECTED_BRANCHES=("btstack" "main" "master" "develop" "v0.9")
 
 # --- FUNCTIONS ---
 is_protected() {
